@@ -1,5 +1,6 @@
 @import url("variables.css");
 @import url("header.css");
+@import url("hero.css");
 
 
 /* Global Styles */
@@ -16,6 +17,11 @@ ul {
 
 a {
     text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    width: 100%;
 }
 
 .container {
@@ -37,4 +43,16 @@ a {
     color: #FFFFFF;
     font-weight: 700;
     border-radius: 200px;
+    font-size: var(--font-size-base);
+    line-height: 120%;
+    display: block;
+}
+
+.btn--large {
+    font-size: 28px;
+    line-height: 160%;
+    border-radius: 10px;
+    width: 100%;
+    display: block;
+    padding: 16px 24px;
 }
