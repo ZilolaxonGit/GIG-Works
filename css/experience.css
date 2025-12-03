@@ -1,0 +1,96 @@
+.experience {
+    padding: 80px 0;   
+}
+
+.experience__title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.experience__card {
+    width: 355px;
+    height: 187px;
+    overflow: hidden;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px 0px #00000040;
+}
+
+.experience__row {
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.experience__card-first {
+    width: 100%;
+    height: auto;
+}
+
+.experience__top {
+    background-color: var(--secondary-color);
+    padding:10px;
+    font-weight: 700;
+    line-height: 160%;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    font-weight: 700;
+    font-size: 20px;
+    gap: 10px;
+}
+
+
+.experience__card-first .experience__bottom {
+    padding: 80px 40px;
+}
+.experience__bottom {
+    padding: 20px;
+}
+
+.experience__card-first .experience__bottom h4 {
+    max-width: 420px;
+    line-height: 180%;
+}
+
+
+.experience__top span {
+    padding: 1px 15.5px;
+    background-color: #F9E8DB;
+    color: var(--secondary-color);
+    font-size: 24px;
+    border-radius: 5px;
+}
+
+
+.experience__card-first .row {
+    gap: 40px;
+}
+
+.experience__table td, th {
+    padding: 14px 43px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 160%;
+    border: 1px solid #D9D9D9;
+
+
+}
+
+.experience__table {
+    text-align: center;
+}
+
+
+.table__grey {
+    background-color: #F6F6F6;
+}
+
+.table__light {
+    background-color: #E9AD88;
+    color: #fff;
+}
+
+.table__red {
+    background-color: #863126;
+    color: #fff;
+}

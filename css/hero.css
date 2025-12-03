@@ -6,12 +6,15 @@
 
 .hero__container {
     max-width: 1406px;
+    gap: 46px;
+    display: flex;
+    align-items: center;
 }
 
-.hero__row {
+/* .hero__row {
     justify-content: start !important;
     gap: 46px;
-}
+} */
 
 .hero__title {
     font-size: 32px;
